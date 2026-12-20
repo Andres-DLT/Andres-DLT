@@ -1,0 +1,24 @@
+# Andrés · AI Engineer
+
+I build small language models and search engines to study what changes a prediction and how much it costs to improve it.
+
+[Español](README.md) · [All 20 projects and live demos](README.md#portafolio)
+
+## When does a wider search stop helping?
+
+I implemented HNSW in [Vector Atlas](https://andres-dlt.github.io/vector-atlas-3d/) and compared it with exhaustive search on 3,000 synthetic queries across three datasets. On the semantic atlas, increasing `efSearch` from 8 to 72 more than tripled the number of distance evaluations with no gain in recall. On the spiral, increasing it from 8 to 32 improved recall from 99.70% to 100%.
+
+![Distance evaluations per query for 1,000 synthetic atlas queries. Exhaustive search takes 160 evaluations.](atlas.svg)
+
+These counts measure work, not wall-clock latency. The queries are noisy versions of indexed vectors. [Read the benchmark](https://github.com/Andres-DLT/vector-atlas-3d/blob/main/experiments/recall.mjs) or reproduce it with Node.js 22 or 24.
+
+```sh
+git clone --depth 1 https://github.com/Andres-DLT/vector-atlas-3d.git
+cd vector-atlas-3d
+node experiments/recall.mjs
+```
+
+## Language experiments
+
+- **[Micro-GPT](https://andres-dlt.github.io/micro-gpt-cristal/)** · Trace a variable through a Transformer with Logit Lens, then patch activations to test a causal hypothesis. [Python and JavaScript implementations](https://github.com/Andres-DLT/micro-gpt-cristal)
+- **[Folio](https://folio-rag-andres-dlt.streamlit.app/)** · Character fragments improved top-one page retrieval from 17/22 to 19/22. Correct abstentions fell from 4/5 to 3/5 on the small unanswerable subset. [Evaluation data](https://github.com/Andres-DLT/folio-rag/tree/main/evaluacion)
