@@ -2,7 +2,7 @@
 
 I develop new AI systems. I use small language models and search engines to study **what changes a prediction and how much it costs to improve it**. You can explore my experiments in a browser and reproduce them with Python and JavaScript.
 
-[Español](README.md) · [All 20 projects and live demos](README.md#portafolio)
+[Full profile](README.md) · [All 20 projects and live demos](README.md#portfolio)
 
 ## Research and engineering
 
@@ -16,7 +16,7 @@ I implemented HNSW in [Vector Atlas](https://andres-dlt.github.io/vector-atlas-3
 
 ![Distance evaluations per query for 1,000 synthetic atlas queries. Exhaustive search takes 160 evaluations.](atlas.svg)
 
-These counts measure work, not wall-clock latency. The queries are noisy versions of indexed vectors. [Read the benchmark](https://github.com/Andres-DLT/vector-atlas-3d/blob/main/experiments/recall.mjs) or reproduce it with Node.js 22 or 24.
+These counts measure computational work. Latency depends on the hardware and implementation. The queries are noisy versions of indexed vectors. [Read the benchmark](https://github.com/Andres-DLT/vector-atlas-3d/blob/main/experiments/recall.mjs) or reproduce it with Node.js 22 or 24.
 
 ```sh
 git clone --depth 1 https://github.com/Andres-DLT/vector-atlas-3d.git

@@ -1,12 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 318" width="900" height="318">
+<title>HNSW search cost at 100% recall on the semantic atlas</title>
 <rect width="900" height="318" rx="14" fill="#0c192a"/>
 <g font-family="Arial,sans-serif" font-size="20" fill="#e4efff">
-<text x="30" y="40">efSearch</text><text x="155" y="40">Distancias / consulta</text><text x="760" y="40">Recall@8</text>
-<text x="30" y="76">8</text><rect x="155" y="60" width="157.4" height="17" rx="3" fill="#51e2c4"/><text x="675" y="76">54,67</text><text x="778" y="76">100 %</text>
-<text x="30" y="112">12</text><rect x="155" y="96" width="172.1" height="17" rx="3" fill="#51e2c4"/><text x="675" y="112">59,75</text><text x="778" y="112">100 %</text>
-<text x="30" y="148">20</text><rect x="155" y="132" width="202.9" height="17" rx="3" fill="#51e2c4"/><text x="675" y="148">70,44</text><text x="778" y="148">100 %</text>
-<text x="30" y="184">32</text><rect x="155" y="168" width="359.9" height="17" rx="3" fill="#51e2c4"/><text x="675" y="184">124,97</text><text x="778" y="184">100 %</text>
-<text x="30" y="220">48</text><rect x="155" y="204" width="443.6" height="17" rx="3" fill="#51e2c4"/><text x="675" y="220">154,02</text><text x="778" y="220">100 %</text>
-<text x="30" y="256">72</text><rect x="155" y="240" width="495.9" height="17" rx="3" fill="#51e2c4"/><text x="675" y="256">172,19</text><text x="778" y="256">100 %</text>
-<text x="30" y="292">Exacta</text><rect x="155" y="276" width="460.8" height="17" rx="3" fill="#ffbc75"/><text x="675" y="292">160</text><text x="778" y="292">100 %</text>
+<text x="30" y="40">efSearch</text><text x="155" y="40">Distance evaluations per query</text><text x="760" y="40">Recall@8</text>
+<text x="30" y="76">8</text><rect x="155" y="60" width="157.4" height="17" rx="3" fill="#51e2c4"/><text x="675" y="76">54.67</text><text x="778" y="76">100%</text>
+<text x="30" y="112">12</text><rect x="155" y="96" width="172.1" height="17" rx="3" fill="#51e2c4"/><text x="675" y="112">59.75</text><text x="778" y="112">100%</text>
+<text x="30" y="148">20</text><rect x="155" y="132" width="202.9" height="17" rx="3" fill="#51e2c4"/><text x="675" y="148">70.44</text><text x="778" y="148">100%</text>
+<text x="30" y="184">32</text><rect x="155" y="168" width="359.9" height="17" rx="3" fill="#51e2c4"/><text x="675" y="184">124.97</text><text x="778" y="184">100%</text>
+<text x="30" y="220">48</text><rect x="155" y="204" width="443.6" height="17" rx="3" fill="#51e2c4"/><text x="675" y="220">154.02</text><text x="778" y="220">100%</text>
+<text x="30" y="256">72</text><rect x="155" y="240" width="495.9" height="17" rx="3" fill="#51e2c4"/><text x="675" y="256">172.19</text><text x="778" y="256">100%</text>
+<text x="30" y="292">Exact</text><rect x="155" y="276" width="460.8" height="17" rx="3" fill="#ffbc75"/><text x="675" y="292">160</text><text x="778" y="292">100%</text>
 <path d="M615.8 52V297" stroke="#ffbc75" stroke-width="2" stroke-dasharray="4 4"/></g></svg>
