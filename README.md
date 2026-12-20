@@ -1,8 +1,14 @@
 # Andrés · AI Engineer
 
-Construyo modelos pequeños y motores de búsqueda para entender **qué cambia una predicción y cuánto cuesta mejorarla**. Trabajo con Python y JavaScript. Mis experimentos se pueden explorar en el navegador y repetir desde el código.
+Desarrollo nuevos sistemas de inteligencia artificial. Con modelos de lenguaje pequeños y motores de búsqueda estudio **qué cambia una predicción y cuánto cuesta mejorarla**. Puedes explorar mis experimentos en el navegador y reproducirlos con Python y JavaScript.
 
 [English](EN.md) · [Los 20 proyectos y sus demos](#portafolio) · [Código de los experimentos](https://github.com/Andres-DLT/vector-atlas-3d/tree/main/experiments)
+
+## Investigación e ingeniería
+
+En **biotecnología y salud**, participo en investigaciones sobre el papel de la **epigenética en el cáncer y el envejecimiento**. También colaboro en proyectos de **criptografía cuántica**.
+
+Diseño la **arquitectura y la infraestructura** de los **productos web y las aplicaciones móviles** que desarrollo. En [Certare](https://github.com/Andres-DLT/certare) uso la misma base de código para la web y Android. En [TaskFlow](https://github.com/Andres-DLT/taskflow) muestro cómo definir infraestructura con Terraform y automatizar despliegues.
 
 ## ¿Cuándo deja de ayudar una búsqueda más amplia?
 

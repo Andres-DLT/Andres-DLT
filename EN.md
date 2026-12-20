@@ -1,8 +1,14 @@
 # Andrés · AI Engineer
 
-I build small language models and search engines to study what changes a prediction and how much it costs to improve it.
+I develop new AI systems. I use small language models and search engines to study **what changes a prediction and how much it costs to improve it**. You can explore my experiments in a browser and reproduce them with Python and JavaScript.
 
 [Español](README.md) · [All 20 projects and live demos](README.md#portafolio)
+
+## Research and engineering
+
+My work in **biotechnology and health** includes research on the role of **epigenetics in cancer and aging**. I also contribute to **quantum cryptography** projects.
+
+I build **web products and mobile apps** and design the **software architecture and infrastructure** behind them. [Certare](https://github.com/Andres-DLT/certare) shows how I share a codebase across the web and Android. [TaskFlow](https://github.com/Andres-DLT/taskflow) shows how I define infrastructure with Terraform and automate deployments.
 
 ## When does a wider search stop helping?
 
