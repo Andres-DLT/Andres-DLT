@@ -10,7 +10,7 @@ I build AI systems and use small language models and search engines to study **w
 
 In **biotechnology and health**, I contribute to research on the role of **epigenetics in cancer and aging**. I also work on **quantum cryptography** projects.
 
-I build **web products and mobile apps** and design the **software architecture and infrastructure** behind them. [Hafek](https://hafek.web.app/es) shares one codebase across the web and Android. [TaskFlow](https://github.com/Andres-DLT/taskflow) shows how I use Terraform to define infrastructure and GitHub Actions to automate deployments.
+I build **web products and mobile apps** and design the **software architecture and infrastructure** behind them. [Hafek](https://hafek.web.app/es), my technology consultancy specializing in AI integration, shares one codebase across the web and Android. [TaskFlow](https://github.com/Andres-DLT/taskflow) shows how I use Terraform to define infrastructure and GitHub Actions to automate deployments.
 
 ## When does a wider search stop helping?
 
@@ -91,7 +91,7 @@ Project names link to source code where public. Use the demo links to try the pr
 | --- | --- | --- |
 | [Job Tracker](https://github.com/Andres-DLT/job-tracker) | Move applications across a kanban board and track responses and follow-ups. | [Open](https://job-tracker-gilt-chi.vercel.app) |
 | [Pulso](https://github.com/Andres-DLT/pulso-mercado) | Compare price charts, volatility, and technical indicators across assets. | [Open](https://pulso-mercado.vercel.app) |
-| [Hafek](https://hafek.web.app/es) | Explore my software development and AI integration services on the web and Android. | [Open](https://hafek.web.app/en) |
+| [Hafek](https://hafek.web.app/es) | Explore my technology consultancy specializing in AI integration. | [Open](https://hafek.web.app/en) |
 | [TCT$RK](https://github.com/Andres-DLT/tctsrk) | Choose sizes and quantities in a streetwear storefront and check the subtotal in Mexican pesos. | [Open](https://tctsrk.andresdlt.chatgpt.site) |
 | [Online Store](https://github.com/Andres-DLT/online-store) | Change quantities, check shipping costs, and reload the page to test cart persistence. | [Open](https://online-store-nine-topaz.vercel.app) |
 
