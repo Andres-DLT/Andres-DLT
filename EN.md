@@ -8,7 +8,7 @@ I develop new AI systems. I use small language models and search engines to stud
 
 My work in **biotechnology and health** includes research on the role of **epigenetics in cancer and aging**. I also contribute to **quantum cryptography** projects.
 
-I build **web products and mobile apps** and design the **software architecture and infrastructure** behind them. [Certare](https://github.com/Andres-DLT/certare) shows how I share a codebase across the web and Android. [TaskFlow](https://github.com/Andres-DLT/taskflow) shows how I define infrastructure with Terraform and automate deployments.
+I build **web products and mobile apps** and design the **software architecture and infrastructure** behind them. [Hafek](https://github.com/Andres-DLT/certare) shows how I share a codebase across the web and Android. [TaskFlow](https://github.com/Andres-DLT/taskflow) shows how I define infrastructure with Terraform and automate deployments.
 
 ## When does a wider search stop helping?
 
