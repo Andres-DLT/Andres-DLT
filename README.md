@@ -1,14 +1,16 @@
 # Andrés · AI Engineer
 
+[Interactive portfolio](https://andres-dlt.github.io/?lang=en) · [Panel de proyectos en español](https://andres-dlt.github.io/?lang=es) · [Portfolio source and maintenance](https://github.com/Andres-DLT/Andres-DLT.github.io#readme)
+
 I build AI systems and use small language models and search engines to study **what changes a prediction and how much it costs to improve it**. You can explore my experiments in a browser and reproduce them with Python and JavaScript.
 
-[Research and engineering](#research-and-engineering) · [Search benchmark](#when-does-a-wider-search-stop-helping) · [Language experiments](#language-experiments) · [All 20 projects](#portfolio)
+[Research and engineering](#research-and-engineering) · [Search benchmark](#when-does-a-wider-search-stop-helping) · [Language experiments](#language-experiments) · [All 22 projects](#portfolio)
 
 ## Research and engineering
 
 In **biotechnology and health**, I contribute to research on the role of **epigenetics in cancer and aging**. I also work on **quantum cryptography** projects.
 
-I build **web products and mobile apps** and design the **software architecture and infrastructure** behind them. [Hafek](https://github.com/Andres-DLT/certare) shares one codebase across the web and Android. [TaskFlow](https://github.com/Andres-DLT/taskflow) shows how I use Terraform to define infrastructure and GitHub Actions to automate deployments.
+I build **web products and mobile apps** and design the **software architecture and infrastructure** behind them. [Hafek](https://hafek.web.app/es) shares one codebase across the web and Android. [TaskFlow](https://github.com/Andres-DLT/taskflow) shows how I use Terraform to define infrastructure and GitHub Actions to automate deployments.
 
 ## When does a wider search stop helping?
 
@@ -37,9 +39,9 @@ node experiments/recall.mjs
 ## Portfolio
 
 <details>
-<summary><strong>Explore all 20 projects, source code, and live demos</strong></summary>
+<summary><strong>Explore all 22 projects, source code, and live demos</strong></summary>
 
-Select a project name to read the code or open its demo to try it. Some free services take a moment to start. Apps that store private data require an account.
+Project names link to source code where public. Use the demo links to try the projects. Some free services take a moment to start. Apps that store private data require an account.
 
 ### Language models, search, and evaluation
 
@@ -76,13 +78,20 @@ Select a project name to read the code or open its demo to try it. Some free ser
 | [Radiance Sand](https://github.com/Andres-DLT/radiance-sand) | Mix sand, water, and fire and see how light travels through the scene. | [Open](https://andres-dlt.github.io/radiance-sand/) |
 | [City Smash](https://github.com/Andres-DLT/aplasta-ciudad) | Play as a giant monster in a watercolor city and track how much damage you cause. | [Open](https://andres-dlt.github.io/aplasta-ciudad/) |
 
+### Research tools
+
+| Project | What to try | Demo |
+| --- | --- | --- |
+| [EpiGenome](https://github.com/Andres-DLT/epigenome) | Find gene mentions in article titles and check the linked papers by PMID. | [Open](https://andres-dlt.github.io/epigenome/) |
+| [QuantumShield](https://github.com/Andres-DLT/quantumshield) | Explore a browser-based interoperability demo using fictional files only. | [Open](https://quantumshield-mu.vercel.app/) |
+
 ### Web and mobile products
 
 | Project | What to try | Demo |
 | --- | --- | --- |
 | [Job Tracker](https://github.com/Andres-DLT/job-tracker) | Move applications across a kanban board and track responses and follow-ups. | [Open](https://job-tracker-gilt-chi.vercel.app) |
 | [Pulso](https://github.com/Andres-DLT/pulso-mercado) | Compare price charts, volatility, and technical indicators across assets. | [Open](https://pulso-mercado.vercel.app) |
-| [Hafek](https://github.com/Andres-DLT/certare) | Explore my technology consultancy and AI agency on the web and Android. | [Open](https://andres-dlt.github.io/hafek/) |
+| [Hafek](https://hafek.web.app/es) | Explore my software development and AI integration services on the web and Android. | [Open](https://hafek.web.app/en) |
 | [TCT$RK](https://github.com/Andres-DLT/tctsrk) | Choose sizes and quantities in a streetwear storefront and check the subtotal in Mexican pesos. | [Open](https://tctsrk.andresdlt.chatgpt.site) |
 | [Online Store](https://github.com/Andres-DLT/online-store) | Change quantities, check shipping costs, and reload the page to test cart persistence. | [Open](https://online-store-nine-topaz.vercel.app) |
 

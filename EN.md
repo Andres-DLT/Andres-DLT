@@ -1,14 +1,16 @@
 # Andrés · AI Engineer
 
+[Interactive portfolio](https://andres-dlt.github.io/?lang=en) · [Panel de proyectos en español](https://andres-dlt.github.io/?lang=es) · [Portfolio source and maintenance](https://github.com/Andres-DLT/Andres-DLT.github.io#readme)
+
 I develop new AI systems. I use small language models and search engines to study **what changes a prediction and how much it costs to improve it**. You can explore my experiments in a browser and reproduce them with Python and JavaScript.
 
-[Full profile](README.md) · [All 20 projects and live demos](README.md#portfolio)
+[Full profile](README.md) · [All 22 projects and live demos](README.md#portfolio)
 
 ## Research and engineering
 
 My work in **biotechnology and health** includes research on the role of **epigenetics in cancer and aging**. I also contribute to **quantum cryptography** projects.
 
-I build **web products and mobile apps** and design the **software architecture and infrastructure** behind them. [Hafek](https://github.com/Andres-DLT/certare) shows how I share a codebase across the web and Android. [TaskFlow](https://github.com/Andres-DLT/taskflow) shows how I define infrastructure with Terraform and automate deployments.
+I build **web products and mobile apps** and design the **software architecture and infrastructure** behind them. [Hafek](https://hafek.web.app/es) shows how I share a codebase across the web and Android. [TaskFlow](https://github.com/Andres-DLT/taskflow) shows how I define infrastructure with Terraform and automate deployments.
 
 ## When does a wider search stop helping?
 
