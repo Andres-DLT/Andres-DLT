@@ -14,7 +14,7 @@ I build **web products and mobile apps** and design the **software architecture 
 
 ## When does a wider search stop helping?
 
-I implemented HNSW in [Vector Atlas](https://andres-dlt.github.io/vector-atlas-3d/) and compared it with exhaustive search on 3,000 synthetic queries across three datasets. On the semantic atlas, increasing `efSearch` from 8 to 72 more than tripled the number of distance evaluations with no gain in recall. On the spiral, increasing it from 8 to 32 improved recall from 99.70% to 100%.
+I implemented HNSW in [Vector Atlas](https://andres-dlt.github.io/vector-atlas-3d/) and compared it with exhaustive search on 3,000 synthetic queries across three datasets. On the semantic atlas, raising `efSearch` from 8 to 72 took **2.62 times as many distance evaluations** per query (49.34 versus 129.51) with the same 100% Recall@8. On the spiral, raising it from 8 to 12 changed mean recall from 99.99% to 100.00% at two decimal places. [Results and limitations](https://github.com/Andres-DLT/vector-atlas-3d/blob/main/experiments/README.md)
 
 ![Distance evaluations per query for 1,000 synthetic atlas queries. Exhaustive search takes 160 evaluations.](atlas.svg)
 
