@@ -6,6 +6,12 @@ I build AI systems and use small language models and search engines to study **w
 
 [Research and engineering](#research-and-engineering) · [Search benchmark](#when-does-a-wider-search-stop-helping) · [Language experiments](#language-experiments) · [All 22 projects](#portfolio)
 
+## How to use this profile
+
+Choose a live demo in the [portfolio](#portfolio), change one input, and compare the result with the implementation linked beside it. For example, increase the search width in Vector Atlas and watch how many distances the index evaluates. The benchmark below uses a fixed set of queries so you can repeat the comparison outside the browser.
+
+GitHub displays this README as my profile. The [interactive catalog](https://andres-dlt.github.io/?lang=es) runs separately on GitHub Pages so you can filter the same projects by topic and share a specific search.
+
 ## Research and engineering
 
 In **biotechnology and health**, I contribute to research on the role of **epigenetics in cancer and aging**. I also work on **quantum cryptography** projects.
