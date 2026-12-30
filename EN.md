@@ -4,7 +4,7 @@
 
 I develop new AI systems. I use small language models and search engines to study **what changes a prediction and how much it costs to improve it**. You can explore my experiments in a browser and reproduce them with Python and JavaScript.
 
-[Full profile](README.md) · [All 22 projects and live demos](README.md#portfolio)
+[Full profile](https://github.com/Andres-DLT/Andres-DLT#readme) · [All 22 projects and live demos](https://github.com/Andres-DLT/Andres-DLT#portfolio)
 
 ## Research and engineering
 

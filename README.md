@@ -38,8 +38,14 @@ node experiments/recall.mjs
 
 ## Portfolio
 
+[Browse all projects by technology](https://andres-dlt.github.io/?lang=en) or start with a question.
+
+- **How do you check an AI answer?** Inspect the source page in [Folio](https://folio-rag-andres-dlt.streamlit.app/) and compare retrieval methods in [Fundamenta](https://andres-dlt.github.io/fundamenta-rag/).
+- **What happens when a system loses a connection?** Split a cluster in [Raft Chaos Lab](https://andres-dlt.github.io/raft-chaos-lab/) or try a shared document in [Tinta](https://tinta-docs.vercel.app).
+- **What does a search algorithm trade for speed?** Change the search width in [Vector Atlas](https://andres-dlt.github.io/vector-atlas-3d/) and compare the results with exhaustive search.
+
 <details>
-<summary><strong>Explore all 22 projects, source code, and live demos</strong></summary>
+<summary><strong>Open the directory of 21 technical projects and Hafek</strong></summary>
 
 Project names link to source code where public. Use the demo links to try the projects. Some free services take a moment to start. Apps that store private data require an account.
 
